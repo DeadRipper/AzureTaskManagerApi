@@ -89,7 +89,7 @@ Content-Type: application/json
 
 ```bash
 # Clone the repo
-git clone https://github.com/YOUR_USERNAME/AzureTaskManagerApi.git
+git clone https://github.com/DeadRipper/AzureTaskManagerApi.git
 cd AzureTaskManagerApi/AzureTaskManagerApi
 
 # Start Azurite (in a separate terminal)

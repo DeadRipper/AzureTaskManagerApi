@@ -9,7 +9,8 @@ on:
       - main
 
 env:
-  AZURE_FUNCTIONAPP_NAME: 'your-function-app-name'   # 👈 Replace with your Azure Function App name
+  # Name of the Azure Function App is stored as a repository variable (Settings > Secrets and variables > Actions > Variables)
+  AZURE_FUNCTIONAPP_NAME: ${{ vars.AZURE_FUNCTIONAPP_NAME }}
   AZURE_FUNCTIONAPP_PACKAGE_PATH: './AzureTaskManagerApi'
   DOTNET_VERSION: '8.0.x'
 
@@ -60,4 +61,4 @@ jobs:
         with:
           app-name: ${{ env.AZURE_FUNCTIONAPP_NAME }}
           package: ./publish
-          publish-profile: ${{ secrets.AZURE_FUNCTIONAPP_PUBLISH_PROFILE }}  # 👈 Add this secret in GitHub repo settings
+          publish-profile: ${{ secrets.AZURE_FUNCTIONAPP_PUBLISH_PROFILE }}  # repository secret: publish profile of the Function App
