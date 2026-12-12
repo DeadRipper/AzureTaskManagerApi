@@ -1,10 +1,12 @@
 # Azure Task Manager API
 
-A RESTful Task Manager API built with **Azure Functions v4** (.NET 8, isolated worker model). Demonstrates HTTP triggers, dependency injection, clean architecture, and CI/CD deployment via GitHub Actions.
+[![Build, test and deploy](https://github.com/DeadRipper/AzureTaskManagerApi/actions/workflows/deploy.yml/badge.svg)](https://github.com/DeadRipper/AzureTaskManagerApi/actions/workflows/deploy.yml)
+
+A RESTful Task Manager API built with **Azure Functions v4** (.NET 10, isolated worker model). Demonstrates HTTP triggers, dependency injection, clean architecture, and CI/CD deployment via GitHub Actions.
 
 ## Tech Stack
 
-- **.NET 8** — isolated worker model
+- **.NET 10** — isolated worker model
 - **Azure Functions v4** — HTTP-triggered serverless functions
 - **GitHub Actions** — automated build & deploy to Azure
 - **Application Insights** — logging and monitoring
@@ -81,7 +83,7 @@ Content-Type: application/json
 
 ### Prerequisites
 
-- [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8)
+- [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
 - [Azure Functions Core Tools v4](https://learn.microsoft.com/en-us/azure/azure-functions/functions-run-local)
 - [Azurite](https://learn.microsoft.com/en-us/azure/storage/common/storage-use-azurite) (local Azure Storage emulator)
 
